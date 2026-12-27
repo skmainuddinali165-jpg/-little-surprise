@@ -13,7 +13,9 @@
   --lav: #cbb6ff;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -48,29 +50,31 @@ body {
   z-index: 1;
   width: min(720px,92vw);
   margin: auto;
-  padding: 30px 0 55px;
+  padding: 12px 0 30px;
 }
 
-.hero { padding: 30px 15px; }
+.hero {
+  padding: 12px 12px 5px;
+}
 
 .eyebrow {
   color: var(--gold);
   font: 11px Arial,sans-serif;
-  letter-spacing: .25em;
+  letter-spacing: .2em;
   text-transform: uppercase;
 }
 
 .moon {
-  font-size: 42px;
-  margin-top: 20px;
+  font-size: 34px;
+  margin-top: 8px;
   filter: drop-shadow(0 0 15px #ffb8db);
 }
 
 h1 {
-  font-size: clamp(40px,9vw,68px);
+  font-size: clamp(36px,9vw,62px);
   color: #ffe6f3;
   line-height: 1.05;
-  margin: 15px 0;
+  margin: 10px 0;
   text-shadow: 0 0 25px #ff8fc777;
 }
 
@@ -81,29 +85,29 @@ h1 span {
 }
 
 .sub,.bodycopy {
-  font: 15px/1.8 Arial,sans-serif;
+  font: 14px/1.65 Arial,sans-serif;
   color: #e5d7f0;
   max-width: 480px;
-  margin: 15px auto;
+  margin: 10px auto;
 }
 
 .date {
   color: var(--gold);
-  font: 12px Arial,sans-serif;
-  letter-spacing: .2em;
-  margin-top: 18px;
+  font: 11px Arial,sans-serif;
+  letter-spacing: .16em;
+  margin-top: 12px;
 }
 
-/* Sneha photo frame - full photo visible */
+/* Compact Sneha Photo Frame */
 
 .photo-frame {
-  width: min(270px,75vw);
-  height: 350px;
-  margin: 28px auto 12px;
-  padding: 6px;
-  border-radius: 150px 150px 28px 28px;
+  width: min(190px,55vw);
+  height: 230px;
+  margin: 16px auto 8px;
+  padding: 5px;
+  border-radius: 110px 110px 22px 22px;
   background: linear-gradient(145deg,#ffd98b,#ff8fc7,#cbb6ff);
-  box-shadow: 0 0 25px #ff8fc777,0 0 65px #ffd98b33;
+  box-shadow: 0 0 18px #ff8fc777,0 0 38px #ffd98b33;
   animation: photoGlow 3s infinite alternate;
   overflow: hidden;
   display: flex;
@@ -117,58 +121,64 @@ h1 span {
   object-fit: contain;
   object-position: center center;
   display: block;
-  border-radius: 145px 145px 23px 23px;
+  border-radius: 105px 105px 18px 18px;
 }
 
 @keyframes photoGlow {
-  to { box-shadow: 0 0 40px #ff8fc7aa,0 0 80px #ffd98b55; }
+  to {
+    box-shadow: 0 0 35px #ff8fc7aa,0 0 60px #ffd98b55;
+  }
 }
 
 .photo-caption {
   color: var(--gold);
-  font-size: 16px;
+  font-size: 14px;
   font-style: italic;
-  margin: 12px 0 22px;
+  margin: 8px 0 12px;
 }
 
-/* Glass panels */
+/* Glass Panels */
 
 .panel {
   border: 1px solid #ffffff26;
   background: linear-gradient(145deg,#ffffff16,#ffffff06);
-  box-shadow: 0 20px 70px #0005,inset 0 1px #ffffff20;
-  border-radius: 26px;
-  padding: 28px 20px;
-  margin: 18px 0;
+  box-shadow: 0 15px 45px #0005,inset 0 1px #ffffff20;
+  border-radius: 24px;
+  padding: 22px 17px;
+  margin: 12px 0;
   backdrop-filter: blur(9px);
 }
 
-.hidden { display: none !important; }
+.hidden {
+  display: none !important;
+}
 
 .gift {
-  font-size: 75px;
-  margin: 8px auto 16px;
+  font-size: 62px;
+  margin: 5px auto 10px;
   animation: bob 2s infinite ease-in-out;
 }
 
 @keyframes bob {
-  50% { transform: translateY(-9px) rotate(3deg); }
+  50% {
+    transform: translateY(-9px) rotate(3deg);
+  }
 }
 
 h2 {
-  font-size: clamp(25px,6vw,38px);
+  font-size: clamp(24px,6vw,36px);
   color: var(--gold);
-  margin: 8px 0 12px;
+  margin: 7px 0 10px;
 }
 
 .btn {
   border: 0;
   border-radius: 999px;
-  padding: 14px 24px;
+  padding: 13px 22px;
   background: linear-gradient(100deg,#ff9bc9,#ffd98b);
   color: #32152f;
   font-weight: bold;
-  font-size: 15px;
+  font-size: 14px;
   cursor: pointer;
   box-shadow: 0 8px 28px #ff8fc744;
   transition: .2s;
@@ -180,28 +190,28 @@ h2 {
 }
 
 .letter {
-  font-size: 17px;
-  line-height: 1.85;
+  font-size: 16px;
+  line-height: 1.75;
   color: #fff0f7;
 }
 
 .signature {
   color: var(--gold);
-  font-size: 20px;
+  font-size: 19px;
   font-style: italic;
-  margin-top: 20px;
+  margin-top: 16px;
 }
 
 .cake {
-  font-size: 75px;
+  font-size: 68px;
   filter: drop-shadow(0 0 20px #ffb1d9);
 }
 
 .footer {
   font: 10px Arial,sans-serif;
-  letter-spacing: .12em;
+  letter-spacing: .1em;
   color: #b9a9cb;
-  margin-top: 30px;
+  margin-top: 20px;
 }
 
 .heart {
@@ -214,7 +224,10 @@ h2 {
 }
 
 @keyframes float {
-  to { transform: translateY(-110vh) rotate(30deg); opacity: 0; }
+  to {
+    transform: translateY(-110vh) rotate(30deg);
+    opacity: 0;
+  }
 }
 
 .confetti {
@@ -228,7 +241,10 @@ h2 {
 }
 
 @keyframes fall {
-  to { transform: translateY(110vh) rotate(780deg); opacity: 0; }
+  to {
+    transform: translateY(110vh) rotate(780deg);
+    opacity: 0;
+  }
 }
 </style>
 </head>
@@ -242,6 +258,7 @@ h2 {
 <section class="hero">
 
 <div class="eyebrow">A tiny corner of the universe, made for you</div>
+
 <div class="moon">🌙 ✨</div>
 
 <h1>Hey, <span>Sneha!</span></h1>
@@ -265,33 +282,46 @@ A beautiful smile, a beautiful soul ♡
 </section>
 
 <section class="panel" id="start">
+
 <div class="gift">🎁</div>
+
 <h2>A little surprise is waiting</h2>
+
 <p class="bodycopy">
 No big speech. No ordinary birthday text.
 Just a few warm wishes, wrapped up for you.
 </p>
+
 <button class="btn" onclick="reveal('giftstep')">
 Open your surprise ✨
 </button>
+
 </section>
 
 <section class="panel hidden" id="giftstep">
+
 <div class="gift">🦋</div>
+
 <div class="eyebrow">SURPRISE NO. 01</div>
+
 <h2>A wish, just for you</h2>
+
 <p class="bodycopy">
 May your days be filled with little reasons to smile,
 people who make you feel valued,
 and moments you wish could last a little longer.
 </p>
+
 <button class="btn" onclick="reveal('letterstep')">
 There's a letter for you 💌
 </button>
+
 </section>
 
 <section class="panel hidden" id="letterstep">
+
 <div class="eyebrow">A FEW WORDS FROM A FRIEND</div>
+
 <h2>Dear Sneha,</h2>
 
 <p class="letter">
@@ -311,10 +341,13 @@ May this new chapter be kinder, happier and full of wonderful surprises.
 <button class="btn" onclick="reveal('finalstep');celebrate()">
 Make the birthday magic happen 🎂
 </button>
+
 </section>
 
 <section class="panel hidden" id="finalstep">
+
 <div class="eyebrow">TODAY IS ALL ABOUT YOU</div>
+
 <div class="cake">🎂</div>
 
 <h1 style="font-size:clamp(34px,8vw,58px)">
@@ -327,13 +360,14 @@ and your dreams find their way to you.
 Have the loveliest birthday! 🥳
 </p>
 
-<div style="font-size:28px;margin:18px">
+<div style="font-size:28px;margin:15px">
 🌷 ✨ 🦋 ✨ 🌷
 </div>
 
 <button class="btn" onclick="celebrate()">
 Celebrate again 🎉
 </button>
+
 </section>
 
 <div class="footer">
@@ -344,39 +378,61 @@ MADE WITH CARE · A BIRTHDAY SURPRISE FOR SNEHA
 
 <script>
 function reveal(id) {
+
   document.querySelectorAll('.panel').forEach(p =>
     p.classList.add('hidden')
   );
 
   document.getElementById(id).classList.remove('hidden');
 
-  window.scrollTo({top:0,behavior:'smooth'});
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
 
   if(id === 'giftstep') burstHearts();
 }
 
 function celebrate() {
+
   for(let i=0;i<95;i++) {
-    let e=document.createElement('i');
-    e.className='confetti';
-    e.style.left=Math.random()*100+'vw';
-    e.style.background=['#ff8fc7','#ffd98b','#cbb6ff','#fff'][i%4];
-    e.style.animationDelay=Math.random()*1.5+'s';
+
+    let e = document.createElement('i');
+
+    e.className = 'confetti';
+
+    e.style.left = Math.random()*100+'vw';
+
+    e.style.background =
+      ['#ff8fc7','#ffd98b','#cbb6ff','#fff'][i%4];
+
+    e.style.animationDelay = Math.random()*1.5+'s';
+
     document.body.appendChild(e);
-    setTimeout(()=>e.remove(),5500);
+
+    setTimeout(() => e.remove(),5500);
   }
 }
 
 function burstHearts() {
+
   for(let i=0;i<12;i++) {
-    let e=document.createElement('span');
-    e.className='heart';
-    e.textContent=['♡','✦','♥'][i%3];
-    e.style.left=Math.random()*100+'vw';
-    e.style.animationDelay=Math.random()*2+'s';
-    e.style.fontSize=(14+Math.random()*20)+'px';
+
+    let e = document.createElement('span');
+
+    e.className = 'heart';
+
+    e.textContent = ['♡','✦','♥'][i%3];
+
+    e.style.left = Math.random()*100+'vw';
+
+    e.style.animationDelay = Math.random()*2+'s';
+
+    e.style.fontSize = (14+Math.random()*20)+'px';
+
     document.body.appendChild(e);
-    setTimeout(()=>e.remove(),9500);
+
+    setTimeout(() => e.remove(),9500);
   }
 }
 </script>
