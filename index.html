@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -95,11 +94,11 @@ h1 span {
   margin-top: 18px;
 }
 
-/* Sneha photo frame */
+/* Sneha photo frame - full photo visible */
 
 .photo-frame {
   width: min(270px,75vw);
-  height: 330px;
+  height: 350px;
   margin: 28px auto 12px;
   padding: 6px;
   border-radius: 150px 150px 28px 28px;
@@ -107,13 +106,16 @@ h1 span {
   box-shadow: 0 0 25px #ff8fc777,0 0 65px #ffd98b33;
   animation: photoGlow 3s infinite alternate;
   overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .photo-frame img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center;
+  object-fit: contain;
+  object-position: center center;
   display: block;
   border-radius: 145px 145px 23px 23px;
 }
